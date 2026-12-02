@@ -203,7 +203,7 @@
 
     nmap wireshark ffuf gobuster hashcat netcat sbctl
 
-    firefox fractal mpv playerctl gimp mission-center qbittorrent
+    firefox fractal mpv playerctl gimp mission-center qbittorrent unrar
     smartmontools yt-dlp songrec lmstudio sillytavern legcord upscayl spotify freetube
 
     steam-run mangohud protontricks protonup-qt piper xwayland-satellite prismlauncher heroic
